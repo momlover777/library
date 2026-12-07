@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../ConsoleApp24/ConsoleApp24.csproj" Id="4948620d-97f1-4d0e-b0ae-f214765b8f87" />
+  <Project Path="ClassLibrary1.csproj" />
+</Solution>
